@@ -4,6 +4,6 @@ using namespace std;
 
 int main()
 {
-    cout << "Hello world!" << endl;
+    cout << "This is task for Programm quality Testing" << endl;
     return 0;
 }
